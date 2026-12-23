@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Obi’s pet profile</title>
+<title>Obi Dale | Pet Profile</title>
 <style>
 * {box-sizing:border-box}
 body {margin:0;background:#f3f6fa;color:#142d50;font:18px/1.5 system-ui,sans-serif}
@@ -19,48 +19,95 @@ header:before {content:"";position:absolute;top:0;left:0;width:100%;height:21px;
 .paw:before {content:"";position:absolute;left:2px;top:-13px;width:9px;height:12px;border-radius:50%;background:currentColor;box-shadow:13px 0,-11px 9px,24px 9px}
 h1 {font-size:clamp(42px,9vw,58px);line-height:1.1;letter-spacing:-.045em;margin:19px 0 8px}
 .status {font-weight:650;color:#096356;font-size:17px}
-section,aside {padding:24px clamp(17px,5vw,38px)}
-h2 {font-size:24px;line-height:1.25;margin:0 0 12px;letter-spacing:-.03em}
-dl {margin:0}
-dl div {display:flex;justify-content:space-between;gap:5px 12px;flex-wrap:wrap;padding:11px 0;border-bottom:1px solid #dce5ed}
-dt {color:#52647b}
-dd {margin:0;font-weight:650;font-variant-numeric:tabular-nums}
-aside {background:#fff5e7;color:#473428;font:21px/1.48 Georgia,serif}
-aside h2 {color:#963532;font-size:29px}
-p {margin:12px 0}
-footer {text-align:center;color:#536780;font-size:15px;padding:18px}
+section {padding:24px clamp(17px,5vw,38px)}
+nav {display:flex;justify-content:center;gap:24px;border-bottom:1px solid #dce5ed;background:white}
+nav a {color:#194f83;padding:16px 0;font-weight:650;text-decoration:none;border-bottom:3px solid transparent}
+nav a:hover,nav a:focus {border-color:#008377}
+section+section {border-top:8px solid #f3f6fa}
+dl div:last-child {border:0}
+footer {text-align:center;color:#536780;font-size:16px;padding:18px}
+
+.bar {background:white;border-bottom:1px solid #dce5ed}
+.tools {width:min(94%, 880px);margin:auto;display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+.brand {font-size:22px;font-weight:800;letter-spacing:-.04em;color:#163e69;text-decoration:none}
+.brand span {color:#08796c}
+details {position:relative}
+summary {cursor:pointer;font-weight:650;padding:10px 16px;background:#e0f3f3;color:#145467;border-radius:12px}
+.menu {position:absolute;right:0;top:calc(100% + 6px);width:min(290px,92vw);z-index:2;background:white;border:1px solid #dce5ed;border-radius:15px;box-shadow:0 10px 32px #142d5026;padding:8px}
+.menu a, .resource {display:flex;justify-content:space-between;align-items:center;color:#194f83;text-decoration:none;padding:13px 8px;font-weight:600}
+.menu a:hover,.resource:hover {background:#eff8fa}
+.resource {border-top:1px solid #dce5ed}
+.resource:after {content:"↗";margin-left:10px}
+nav {gap:clamp(10px,4vw,28px);flex-wrap:wrap;font-size:clamp(15px,4vw,18px)}
+section {scroll-margin-top:10px}
 </style>
 </head>
 <body>
-<main>
+<div class="bar">
+<div class="tools">
+<a class="brand" href="#profile">Pet<span>Profile</span></a>
+<details>
+<summary>Menu</summary>
+<div class="menu">
+<a href="#profile">Obi Dale</a>
+<a href="#details">Pet details</a>
+<a href="#registration">Microchip registration</a>
+<a href="#resources">PetPlace resources</a>
+</div>
+</details>
+</div>
+</div>
+<main id="profile">
 <article>
 <header>
 <div aria-hidden="true" class="tag"><span class="paw"></span>OBI<br>DALE</div>
 <h1>Obi Dale</h1>
-<div class="status">✓ Registered name updated</div>
+<div class="status">Shepherd · Male</div>
 </header>
-<section>
-<h2>Microchip registration</h2>
+<nav aria-label="Profile sections">
+<a href="#details">Pet details</a>
+<a href="#registration">Registration</a>
+<a href="#resources">Resources</a>
+</nav>
+<section id="details">
+<h2>Pet details</h2>
 <dl>
-<div><dt>Previous name</dt><dd>Obi</dd></div>
-<div><dt>Registered name</dt><dd>Obi Dale</dd></div>
-<div><dt>Registry</dt><dd>PetPlace</dd></div>
-<div><dt>Microchip ID</dt><dd>981020035248386</dd></div>
 <div><dt>Species</dt><dd>Dog</dd></div>
 <div><dt>Breed</dt><dd>Shepherd</dd></div>
 <div><dt>Sex</dt><dd>Male</dd></div>
 <div><dt>Birthday</dt><dd>March 17, 2019</dd></div>
 </dl>
 </section>
-<aside>
-<h2>Merry Christmas, Dad.</h2>
-<p>I went through all the trouble of “legally” changing Obi’s name. Turns out the paperwork was one little box on his microchip registration.</p>
-<p>I typed in your middle name and hit save.</p>
-<p>Now the very record that helps him find his way home has a little piece of you in it.</p>
-<p>Love,<br><em>Tyler</em></p>
-</aside>
+<section id="registration">
+<h2>Microchip registration</h2>
+<dl>
+<div><dt>Registered name</dt><dd>Obi Dale</dd></div>
+<div><dt>Previous name</dt><dd>Obi</dd></div>
+<div><dt>Registry</dt><dd>PetPlace</dd></div>
+<div><dt>Microchip ID</dt><dd>981020035248386</dd></div>
+</dl>
+</section>
+<section id="resources">
+<h2>PetPlace resources</h2>
+<a class="resource" href="https://www.petplace.com/report-lost-or-found-pet">Report a lost or found pet</a>
+<a class="resource" href="https://www.petplace.com/pet-protection">Pet protection</a>
+<a class="resource" href="https://www.petplace.com/care">Pet care</a>
+<a class="resource" href="https://www.petplace.com/pet-adoption">Pet adoption</a>
+</section>
 </article>
-<footer>Family keepsake · Based on Obi’s PetPlace profile</footer>
+<footer>Pet profile maintained by the owner</footer>
 </main>
+<script>
+const menu = document.querySelector('details');
+document.addEventListener('click', event => {
+  if (!menu.contains(event.target) || event.target.closest('a')) menu.open = false;
+});
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+</script>
 </body>
 </html>
